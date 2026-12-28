@@ -31,12 +31,10 @@ function dialogPhoto() {
 
 const dialogInfo = () => document.querySelector<HTMLElement>("dialog.dlg[open] .dinfo");
 
-/** True when the element is on screen, and inside the visible part of the carousel if it is in one. */
+/** True when the element is on screen. */
 function visible(el: HTMLElement) {
   const r = el.getBoundingClientRect();
-  if (r.width === 0 || r.bottom < 0 || r.top > innerHeight || r.right < 0 || r.left > innerWidth) return false;
-  const vp = el.closest(".feat-viewport")?.getBoundingClientRect();
-  return !vp || (r.right > vp.left + 8 && r.left < vp.right - 8);
+  return r.width > 0 && r.bottom >= 0 && r.top <= innerHeight && r.right >= 0 && r.left <= innerWidth;
 }
 
 /** Waits (briefly) for an image to be ready to paint, so the morph doesn't land on a blank photo. */

@@ -21,7 +21,6 @@ import {
 } from "@/lib/catalog";
 import Hero from "./Hero";
 import ClubCard from "./ClubCard";
-import FeaturedCarousel from "./FeaturedCarousel";
 import ClubDialog from "./ClubDialog";
 import { openWithMorph } from "@/lib/morph";
 import PicksTray from "./PicksTray";
@@ -239,15 +238,6 @@ export default function Catalog() {
             Couldn&apos;t load the club list right now. Please refresh in a
             minute.
           </p>
-        )}
-        {/* Featured carousel: only on the full list, not while searching or filtering by type */}
-        {status === "ready" && !q && category === "all" && (
-          <FeaturedCarousel
-            clubs={clubs.filter((c) => c.featured)}
-            picked={picked}
-            onOpen={openFrom}
-            onToggle={toggle}
-          />
         )}
         {status === "ready" && !sections.length && (
           <p className="empty">

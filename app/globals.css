@@ -477,8 +477,7 @@ main {
   box-shadow: 0 0 0 2px var(--g2);
 }
 /* Hover lift: the card rises off the page with a deep, soft shadow and the photo zooms in slightly.
-   Only on devices that can hover, so a tap on a phone doesn't leave a card stuck in the air.
-   Uses translate/scale rather than transform, because Embla sets an inline transform on carousel slides. */
+   Only on devices that can hover, so a tap on a phone doesn't leave a card stuck in the air. */
 @media (hover: hover) {
   .card:hover {
     translate: 0 -8px;
@@ -493,23 +492,6 @@ main {
   }
   .card:hover .card-img img {
     transform: scale(1.05);
-  }
-  /* Carousel cards rise without growing: Embla moves looped cards with a big inline transform,
-     and scale would multiply that offset too, throwing the card tens of pixels sideways. */
-  .feat-track > .card:hover {
-    scale: none;
-  }
-  /* The half-visible cards at the carousel edges stay flat: a lifted sliver looks broken. */
-  .feat-track > .card.peek:hover {
-    translate: none;
-    scale: none;
-    box-shadow: none;
-  }
-  .feat-track > .card.peek.on:hover {
-    box-shadow: 0 0 0 2px var(--g2);
-  }
-  .feat-track > .card.peek:hover .card-img img {
-    transform: none;
   }
 }
 .card-img {
@@ -681,133 +663,6 @@ main {
   }
   .card-note {
     display: none;
-  }
-}
-
-/* Featured carousel: same card widths as the grid (5 / 4 / 3 / 2 across), sliding sideways */
-.feat {
-  margin-top: 26px;
-  padding: 16px;
-  border-radius: 14px;
-  background: light-dark(#fff8dc, #2a2610);
-  border: 1px solid light-dark(#f1dd94, #4a4120);
-}
-.feat-head {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding-bottom: 8px;
-  border-bottom: 2px solid var(--y);
-}
-.feat-head h2 {
-  font-size: 30px;
-  line-height: 1.05;
-  margin: 0;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  flex-wrap: wrap;
-}
-.feat-star {
-  color: var(--y);
-  -webkit-text-stroke: 1px #b8901a;
-}
-.feat-nav {
-  margin-left: auto;
-  display: flex;
-  gap: 8px;
-  flex: none;
-}
-.feat-nav button {
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  border: 1.5px solid var(--line);
-  background: var(--card);
-  color: var(--g2);
-  font-size: 26px;
-  line-height: 1;
-  cursor: pointer;
-  display: grid;
-  place-items: center;
-}
-.feat-nav button:hover {
-  background: var(--g2);
-  border-color: var(--g2);
-  color: #fff;
-}
-.feat-play svg {
-  width: 20px;
-  height: 20px;
-  fill: currentColor;
-}
-/* Padding gives the hover lift and its shadow room inside the clipped viewport. */
-.feat-viewport {
-  --gap: 16px;
-  --per: 4;
-  --peek: 48px;
-  overflow: hidden;
-  margin-top: 2px;
-  padding: 12px 0 28px;
-  margin-bottom: -18px;
-}
-.feat-track {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  touch-action: pan-y pinch-zoom;
-  backface-visibility: hidden;
-}
-/* --per full cards, plus a --peek-wide slice of the cards before and after.
-   Spacing is margin-right, not flex gap: Embla counts the margin when it loops the last card round to the front. */
-.feat-track > .card {
-  flex: 0 0
-    calc((100% - 2 * var(--peek) - (var(--per) + 1) * var(--gap)) / var(--per));
-  min-width: 0;
-  margin-right: var(--gap);
-}
-@media (max-width: 1024px) {
-  .feat-viewport {
-    --per: 3;
-  }
-}
-@media (max-width: 640px) {
-  .feat {
-    padding: 10px;
-  }
-  .feat-head h2 {
-    font-size: 24px;
-  }
-  .feat-viewport {
-    --per: 1;
-    --gap: 10px;
-    --peek: 20px;
-  }
-  /* Keep "★ Featured this week" on one line next to the buttons: smaller buttons, count hidden. */
-  .feat-head {
-    gap: 8px;
-  }
-  .feat-head h2 {
-    flex-wrap: nowrap;
-    white-space: nowrap;
-    font-size: 22px;
-    gap: 6px;
-  }
-  .feat-head .sec-meta {
-    display: none;
-  }
-  .feat-nav {
-    gap: 6px;
-  }
-  .feat-nav button {
-    width: 36px;
-    height: 36px;
-    font-size: 22px;
-  }
-  .feat-play svg {
-    width: 16px;
-    height: 16px;
   }
 }
 

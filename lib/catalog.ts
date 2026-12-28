@@ -42,8 +42,6 @@ export type CatalogRow = {
   price?: string;
   in_hand?: string;
   photos?: string;
-  /** "TRUE" when the Inventory "Featured" checkbox is ticked. */
-  featured?: string;
 };
 
 export type Club = {
@@ -68,8 +66,6 @@ export type Club = {
   price: number;
   photos: string[];
   inHand: boolean;
-  /** Ticked "Featured" in the sheet: shown in the Featured carousel at the top. */
-  featured: boolean;
 };
 
 // Brands as they should display, with patterns that catch common misspellings in the sheet.
@@ -174,7 +170,6 @@ export function toClub(r: CatalogRow): Club {
     price: Number(String(r.price ?? "").replace(/[^0-9.]/g, "")) || 0,
     photos: photoList(tag, r.photos),
     inHand: String(r.in_hand).trim().toUpperCase() === "TRUE",
-    featured: String(r.featured ?? "").trim().toUpperCase() === "TRUE",
   };
 }
 
