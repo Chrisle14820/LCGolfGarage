@@ -87,6 +87,14 @@
     "folder": "DR-22 - Vice - Limited Edition USA Driver - Driver",
     "count": 6
   },
+  "DR-28": {
+    "folder": "DR-28 - Cobra - King LDT - Driver",
+    "count": 5
+  },
+  "DR-30": {
+    "folder": "DR-30 - Callaway - Paradym - Driver",
+    "count": 5
+  },
   "FW-01": {
     "folder": "FW-01 - Callaway - Quantum Max - Fairway Wood",
     "count": 5
@@ -119,6 +127,22 @@
     "folder": "FW-08 - XXIO - 14 - Fairway Wood",
     "count": 5
   },
+  "FW-09": {
+    "folder": "FW-09 - Callaway - Ai Smoke - Fairway Wood",
+    "count": 5
+  },
+  "FW-10": {
+    "folder": "FW-10 - Cobra - Air X - Fairway Wood",
+    "count": 5
+  },
+  "FW-12": {
+    "folder": "FW-12 - Cobra - Air X - Fairway Wood",
+    "count": 5
+  },
+  "FW-13": {
+    "folder": "FW-13 - XXIO - Prime Royal Edition - Fairway Wood",
+    "count": 5
+  },
   "HY-01": {
     "folder": "HY-01 - Callaway - Quantum Max - Hybrid",
     "count": 5
@@ -148,8 +172,12 @@
     "count": 5
   },
   "HY-09": {
-    "folder": "HY-09",
+    "folder": "HY-09 - TaylorMade - SLDR S - Hybrid",
     "count": 6
+  },
+  "HY-10": {
+    "folder": "HY-10 - XXIO - Prime Royal Edition - Hybrid",
+    "count": 5
   },
   "IR-01": {
     "folder": "IR-01 - Srixon - ZX4 MK II - Iron Set",
@@ -162,6 +190,18 @@
   "IR-03": {
     "folder": "IR-03 - PXG - 0211 XCOR2 - Iron Set",
     "count": 5
+  },
+  "IR-04": {
+    "folder": "IR-04 - Fourteen - TC-888 Forged - Iron Set",
+    "count": 4
+  },
+  "IR-07": {
+    "folder": "IR-07 - Powerbilt - TPS 6.0 - Iron Set",
+    "count": 4
+  },
+  "IR-08": {
+    "folder": "IR-08 - TaylorMade - Burner Plus - Iron Set",
+    "count": 3
   },
   "PT-01": {
     "folder": "PT-01 - Scotty Cameron - Phantom X 9.5 - Putter",
@@ -270,6 +310,22 @@
   "PT-28": {
     "folder": "PT-28 - Napa - Gold Refinished Vintage Putter - Putter",
     "count": 2
+  },
+  "PT-31": {
+    "folder": "PT-31 - Scotty Cameron - Select Newport 3 - Putter",
+    "count": 5
+  },
+  "PT-32": {
+    "folder": "PT-32 - Odyssey - Giraffe Beam Double Wide - Putter",
+    "count": 5
+  },
+  "PT-33": {
+    "folder": "PT-33 - Odyssey - Giraffe Beam Jailbird Mini - Putter",
+    "count": 5
+  },
+  "PT-35": {
+    "folder": "PT-35 - PXG - Battle Ready II Blackjack - Putter",
+    "count": 5
   },
   "SI-01": {
     "folder": "SI-01 - Tommy Armour - 845 V-31 Blade - Single Iron",
