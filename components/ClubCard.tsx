@@ -50,6 +50,7 @@ export default function ClubCard({ club: c, picked, onOpen, onToggle }: Props) {
         <div className="card-brand">{c.brand}</div>
         <h3 className="card-model">{c.model}</h3>
         {c.specs && <p className="card-specs">{c.specs}</p>}
+        {c.upgradedShaft && <span className="shaft-badge">Upgraded shaft</span>}
       </div>
 
       <div className="card-price">

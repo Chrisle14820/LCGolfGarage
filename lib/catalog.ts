@@ -41,6 +41,8 @@ export type CatalogRow = {
   notes?: string;
   price?: string;
   in_hand?: string;
+  /** "TRUE" when the Inventory "Upgraded shaft?" box is ticked. */
+  upgraded_shaft?: string;
   photos?: string;
 };
 
@@ -54,6 +56,8 @@ export type Club = {
   name: string;
   /** Brand new, still in the plastic: the sheet name starts with "NEW". */
   isNew: boolean;
+  /** Has an aftermarket / upgraded shaft: shown as a badge. */
+  upgradedShaft: boolean;
   loft: string;
   details: string;
   /** Card fields: brand and model split from the name, plus the specs line pieces. */
@@ -160,6 +164,7 @@ export function toClub(r: CatalogRow): Club {
     type,
     name,
     isNew,
+    upgradedShaft: String(r.upgraded_shaft).trim().toUpperCase() === "TRUE",
     loft,
     // Same order as the card specs (dexterity, degrees, flex), then condition.
     details: [vintage ? type : "", hand, loft, flex, condition].filter(Boolean).join(" · "),
@@ -187,7 +192,7 @@ export function matches(c: Club, category: string, query: string) {
   if (!query) return true;
   // The cards say RH/LH, but shoppers may search "left handed" or "lefty", so add the words too.
   const handWords = / LH( |$)/.test(` ${c.specs} `) ? " left handed lefty" : / RH( |$)/.test(` ${c.specs} `) ? " right handed" : "";
-  const hay = `${c.tag} ${c.brand} ${c.name} ${c.loft} ${c.details} ${c.category} ${c.type}${c.isNew ? " new" : ""}${handWords} ${c.notes}`.toLowerCase();
+  const hay = `${c.tag} ${c.brand} ${c.name} ${c.loft} ${c.details} ${c.category} ${c.type}${c.isNew ? " new" : ""}${c.upgradedShaft ? " upgraded shaft" : ""}${handWords} ${c.notes}`.toLowerCase();
   return query.split(/\s+/).every((w) => hay.includes(w));
 }
 

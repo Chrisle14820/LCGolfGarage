@@ -548,6 +548,19 @@ main {
   color: #fff;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
 }
+.shaft-badge {
+  display: inline-block;
+  font: italic 700 13px/1 var(--cond);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 5px 8px;
+  border-radius: 4px;
+  background: #1f5fa8;
+  color: #fff;
+}
+.card-body .shaft-badge {
+  margin-top: 6px;
+}
 .card-new {
   position: absolute;
   top: 8px;
