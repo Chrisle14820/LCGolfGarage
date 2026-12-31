@@ -1,6 +1,6 @@
 import type { NextConfig } from "next";
 
-// GitHub Pages serves the site from /lovetochasegolf. The deploy workflow sets
+// GitHub Pages serves the site from /<repo name>. The deploy workflow sets
 // PAGES_BASE_PATH; locally it is empty so `npm run dev` works at http://localhost:3000.
 const basePath = process.env.PAGES_BASE_PATH ?? "";
 
