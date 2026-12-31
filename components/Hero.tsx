@@ -6,8 +6,8 @@ export default function Hero({ stats }: { stats: string }) {
           <h1>LC Golf Garage</h1>
           <p>
             Pre-owned golf clubs, DFW. Every club has a tag number. Tap the ones
-            you want and copy a
-            message to send me on Facebook. Local pickup in Arlington.
+            you want and copy a message to send me on Facebook. Local pickup in
+            Arlington, TX.
           </p>
           <ul className="how">
             <li>
