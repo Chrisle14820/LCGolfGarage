@@ -173,10 +173,10 @@ export default function Catalog() {
 
   const stats =
     status === "loading"
-      ? "Love To Chase Golf · loading inventory…"
+      ? "LC Golf Garage · loading inventory…"
       : status === "error"
-        ? "Love To Chase Golf"
-        : `${clubs.length} clubs · Love To Chase Golf · updated ${updated}`;
+        ? "LC Golf Garage"
+        : `${clubs.length} clubs · LC Golf Garage · updated ${updated}`;
 
   const chips: [string, string, number][] = [
     ["all", "All", clubs.length],

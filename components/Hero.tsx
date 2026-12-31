@@ -3,9 +3,10 @@ export default function Hero({ stats }: { stats: string }) {
     <header className="hero">
       <div className="wrap">
         <div>
-          <h1>Pre-owned golf clubs, DFW</h1>
+          <h1>LC Golf Garage</h1>
           <p>
-            Every club has a tag number. Tap the ones you want and copy a
+            Pre-owned golf clubs, DFW. Every club has a tag number. Tap the ones
+            you want and copy a
             message to send me on Facebook. Local pickup in Arlington.
           </p>
           <ul className="how">
